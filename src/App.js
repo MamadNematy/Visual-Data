@@ -13,6 +13,7 @@ import Swiper from "./Components/Swiper/Swiper";
 import TeamSection from "./Components/TeamSection/TeamSection";
 import ContactSection from "./Components/ContactSection/ContactSection";
 import Footer from "./Components/Footer/Footer";
+import "./responsive.css";
 
 function App() {
   return (
