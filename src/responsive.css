@@ -1,0 +1,101 @@
+/* ===== تبلت و موبایل ===== */
+.navbar-toggle {
+  display: none;
+}
+
+/* در دستگاه لمسی hover وجود ندارد */
+@media (hover: none) {
+  .social-icons { opacity: 1; }
+}
+
+@media (max-width: 900px) {
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; }
+  img, iframe { max-width: 100%; }
+
+  /* منوی همبرگری */
+  .navbar-container { flex-wrap: wrap; padding: 8px 16px; gap: 10px; }
+  .navbar-logo { margin: 0; font-size: 20px; }
+  .navbar-logo img { width: 40px; height: 40px; }
+  .navbar-toggle {
+    display: block;
+    margin-inline-start: auto;
+    background: none;
+    border: 0;
+    color: #fff;
+    font-size: 26px;
+    cursor: pointer;
+  }
+  .navbar-container ul { display: none; order: 3; width: 100%; }
+  .navbar-container ul.open { display: flex; flex-direction: column; gap: 0; }
+  .navbar-container ul li { padding: 10px 0; }
+
+  .about-container,
+  .count-section,
+  .features-section,
+  .services-section,
+  .portfolio-section { padding: 48px 24px; }
+
+  .about-container,
+  .features-section { flex-direction: column; align-items: center; }
+  .about-image { width: 100%; max-width: 500px; }
+  .about-image img { display: block; width: 100%; height: auto; }
+  .features-content { width: 100%; }
+  .features-image { width: 100%; text-align: center; }
+
+  .count-text,
+  .count-image { flex-basis: 100%; min-width: 0; }
+
+  /* پس‌زمینه ثابت در موبایل درست کار نمی‌کند */
+  .cta-section,
+  .full-swiper-section { background-attachment: scroll; }
+
+  /* ارتفاع اسلایدر با متن بلند هماهنگ شود */
+  .full-swiper-section { height: auto; min-height: 100vh; }
+  .slide-bg { height: auto; min-height: 100vh; padding: 40px 0 70px; }
+}
+
+/* ===== موبایل ===== */
+@media (max-width: 600px) {
+  .navbar-container > li { display: none; }
+
+  .about-container,
+  .count-section,
+  .features-section,
+  .services-section,
+  .portfolio-section { padding: 40px 16px; }
+
+  .hero-overlay { padding: 48px 16px; }
+  .hero-content h1 { font-size: 27px; }
+  .hero-content .highlight { font-size: 26px; }
+  .hero-content p { font-size: 15px; line-height: 1.9; }
+  .hero-services { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .hero .service-box { min-width: 0; padding: 14px 8px; }
+
+  .about-content p { text-align: right; }
+  .count-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .count-box { padding: 14px 8px; }
+
+  .portfolio-categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  .portfolio-categories button { margin: 0; }
+  .portfolio-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .portfolio-item img { height: 120px; }
+  .portfolio-item h4 { font-size: 13px; }
+
+  .cta-overlay { padding: 28px 16px; }
+  .cta-overlay h2 { font-size: 23px; }
+  .overlay { padding: 28px 16px; }
+
+  .contact-section { padding: 48px 16px; }
+  .contact-form,
+  .contact-info { flex-basis: 100%; min-width: 0; }
+  .contact-form .row { flex-direction: column; }
+  .map-box { height: 260px; }
+
+  .scroll-to-top { right: 16px; bottom: 16px; }
+}
